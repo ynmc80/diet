@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="평일 다이어트 체크">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fd3ec"/>
+      <stop offset="1" stop-color="#2fbf8c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <path d="M256 92 C256 92 378 252 378 330 A122 122 0 1 1 134 330 C134 252 256 92 256 92 Z" fill="#ffffff"/>
+  <path d="M198 315 L241 357 L320 272" fill="none" stroke="#0f8f66" stroke-width="38"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
